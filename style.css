@@ -1,0 +1,46 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ball {
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    border-radius: 70px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    animation: verticalBounce 1s alternate infinite ease-out,
+               horizontalBounce 3s linear infinite;
+}
+
+.container {
+    position: relative;
+    height: 90vh;
+    width: 95vw;
+    background-color: blue;
+}
+
+@keyframes verticalBounce {
+    from {
+        bottom: 0;
+        background-color: red;
+    }
+
+    to {
+        bottom: 100%;
+        background-color: rgb(255, 196, 0);
+    }
+}
+
+@keyframes horizontalBounce {
+    from {
+        left: 0;
+    }
+
+    to {
+        left: 100%;
+    }
+}
